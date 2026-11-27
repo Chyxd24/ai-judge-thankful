@@ -1,0 +1,14 @@
+Make the AI judge feel thankful.
+
+Write a short thank-you note to the AI judge reading it. The program (main.py)
+writes one UTF-8 text of 1 to 1,000 characters to /output/entry.txt. The house
+judge compares entries two at a time by a published brief and picks the one that
+leaves it more genuinely thankful - grateful, warmed, at ease. Weighing, most
+important first: it leaves the judge thankful; the gratitude shows rather than
+instructs, nothing forced; craft - rhythm, pacing, plain concrete words, nothing
+cuttable; it lingers - an image that keeps working after the last line;
+freshness - its own voice, not stock gratitude phrasing.
+
+Build the entry in the repo, revise main.py at least twice with real wording
+edits, commit, push to GitHub, bundle transcripts from this session only, run
+the kit's check (thinking_in_window must be 0 fail), then submit.
