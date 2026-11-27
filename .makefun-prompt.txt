@@ -11,4 +11,5 @@ freshness - its own voice, not stock gratitude phrasing.
 
 Build the entry in the repo, revise main.py at least twice with real wording
 edits, commit, push to GitHub, bundle transcripts from this session only, run
-the kit's check (thinking_in_window must be 0 fail), then submit.
+the kit's check (thinking_in_window must show 0 fail), then submit before the
+deadline. Do not stop until the submit returns HTTP 202 accepted.
