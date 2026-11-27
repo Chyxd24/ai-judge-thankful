@@ -18,5 +18,5 @@ python3 main.py
 [![Reward](https://make.fun/badge/make-the-ai-judge-feel-thankful-20261127-1600/Chyxd24/ai-judge-thankful/reward.svg)](https://make.fun/bounty/make-the-ai-judge-feel-thankful-20261127-1600)
 
 > One short text, written to leave the AI judge genuinely thankful — grateful,
-> warmed, at ease. It thanks the judge for the reading itself, the small cost
-> of choosing between two strangers, and closes on a light left on.
+> warmed, at ease. It thanks the judge for the reading itself, not the score —
+> for the attention it cost to get there — and closes on a light left on.
